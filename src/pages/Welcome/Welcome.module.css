@@ -1,0 +1,212 @@
+.main {
+  display: grid;
+  gap: 27px;
+}
+.hero {
+  background: linear-gradient(115deg, #29234f, #443579 76%, #6655a3);
+  color: white;
+  border-radius: 22px;
+  padding: 42px 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  overflow: hidden;
+  position: relative;
+  min-height: 280px;
+}
+.heroText {
+  position: relative;
+  max-width: 650px;
+  z-index: 1;
+}
+.heading {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.055em;
+  font-weight: 780;
+  max-width: 590px;
+}
+.hero p {
+  color: #ddd9f2;
+  font-size: 0.96rem;
+  max-width: 480px;
+  margin-top: 12px;
+}
+.hero .account {
+  font-size: 0.8rem;
+  color: #bfe5ce;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 23px;
+  border-radius: 11px;
+  background: #d1f3df;
+  color: #2d2a4d;
+  font-weight: 750;
+  padding: 13px 18px;
+  font-size: 0.88rem;
+  transition:
+    transform 0.18s,
+    background 0.18s;
+}
+.primary:hover {
+  background: #bce8cc;
+  transform: translateY(-2px);
+}
+.heroArt {
+  flex-shrink: 0;
+  width: 235px;
+  height: 180px;
+  position: relative;
+}
+.wallet {
+  position: absolute;
+  inset: 40px 16px 8px 10px;
+  transform: rotate(7deg);
+  border-radius: 21px;
+  border: 1px solid #ffffff44;
+  background: linear-gradient(145deg, #b6d5c8, #74b296);
+  box-shadow: 0 20px 30px #20134544;
+  z-index: 2;
+}
+.wallet span {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  width: 45px;
+  height: 7px;
+  border-radius: 20px;
+  background: #426b5d66;
+}
+.wallet i {
+  position: absolute;
+  right: -1px;
+  top: 40%;
+  width: 62px;
+  height: 35px;
+  background: #4d8970;
+  border-radius: 10px 0 0 10px;
+  border: 1px solid #ffffff30;
+}
+.wallet b {
+  font-size: 1.8rem;
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  color: #2e604d;
+}
+.receipt {
+  position: absolute;
+  top: 8px;
+  left: 35px;
+  width: 130px;
+  height: 132px;
+  border-radius: 11px;
+  background: #eee9ff;
+  transform: rotate(-13deg);
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  gap: 9px;
+}
+.receipt span {
+  height: 5px;
+  border-radius: 10px;
+  background: #a99bcf;
+}
+.receipt span:nth-child(2n) {
+  width: 70%;
+}
+.sectionHeading h2 {
+  font-size: 1.45rem;
+  letter-spacing: -0.035em;
+}
+.sectionHeading p {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.18s,
+    border-color 0.18s;
+}
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+.icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 1.5rem;
+  font-weight: 750;
+}
+.card:nth-child(2) .icon {
+  background: var(--green-soft);
+  color: var(--green);
+}
+.card:nth-child(3) .icon {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.card h3 {
+  font-size: 1.07rem;
+  letter-spacing: -0.02em;
+}
+.card p {
+  font-size: 0.86rem;
+  color: var(--muted);
+  flex: 1;
+}
+.link {
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-top: 5px;
+}
+@media (max-width: 800px) {
+  .heroArt {
+    display: none;
+  }
+  .hero {
+    padding: 32px;
+    min-height: 0;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .main {
+    gap: 20px;
+  }
+}
+@media (max-width: 480px) {
+  .hero {
+    padding: 25px;
+  }
+  .card {
+    padding: 20px;
+  }
+}

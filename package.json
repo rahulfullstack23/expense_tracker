@@ -1,0 +1,40 @@
+{
+  "name": "expense-tracker-react",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Expense Tracker is a responsive web application designed to help users manage and monitor their daily expenses efficiently. Built using React.js, Redux Toolkit, Context API and Firebase REST API, the application provides an interactive dashboard, user authentication, expense management and category-wise spending analytics.",
+  "homepage": "https://github.com/rahulfullstack23/expense_tracker#readme",
+  "bugs": {
+    "url": "https://github.com/rahulfullstack23/expense_tracker/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahulfullstack23/expense_tracker.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "vite.config.js",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.8.2",
+    "axios": "^1.8.2",
+    "install": "^0.13.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^5.3.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.2",
+    "vite": "^6.3.6"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

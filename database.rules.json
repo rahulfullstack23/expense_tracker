@@ -1,0 +1,21 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "users": {
+      "$uid": {
+        "expenses": {
+          ".read": "auth != null && auth.uid === $uid",
+          ".write": "auth != null && auth.uid === $uid",
+          "$id": {
+            ".validate": "newData.hasChildren(['amount','category','description'])",
+            "amount": {".validate": "newData.isNumber() && newData.val() > 0"},
+            "category": {".validate": "newData.isString() && newData.val().length > 0"},
+            "description": {".validate": "newData.isString() && newData.val().length > 0"},
+            "$other": {".validate": false}
+          }
+        }
+      }
+    }
+  }
+}

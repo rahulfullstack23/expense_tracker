@@ -1,0 +1,8 @@
+.button_div {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+.button_div > button {
+  flex: 1;
+}
